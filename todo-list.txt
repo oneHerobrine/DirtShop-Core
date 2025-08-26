@@ -1,0 +1,23 @@
+DONE: 插件是否正常加载
+DONE: 世界加载在FOLIA上是否正常运行
+TODO: 世界即将重置倒计时
+DONE: 重置后给玩家自动重进选项
+DONE: 泥土世界不生成原版怪物
+DONE: data的最后记录重置时间导致重置世界更改不生效，改为data记录加载时刻
+TODO: 在reload的时候刷新大厅SpawnLocation
+TODO: 将进入的玩家传送到SpawnLocation
+DONE: unload时候先踢出玩家
+DONE: 在泥土世界消除自然结构生成
+TODO: 在指定世界屏蔽指定指令
+TODO: 在代码位置#1加入可选给玩家播放音效
+TODO: 添加货币配置文件
+TODO: 货币兼容Vault
+TODO: 兼容CraftEngine
+TODO: keeplocation功能
+
+TODO: 命令列表:
+TOTEST: - dirtshop rejoin
+TOTEST: - dirtshop teleport
+TODO:   - dirtshop reload
+TODO:   - dirtshop help
+TODO:   - dirtshop setlobby

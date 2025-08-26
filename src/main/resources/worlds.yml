@@ -1,0 +1,34 @@
+world:
+  title: "&b大厅"
+  keep-location: false
+  block-protection: true
+  as-lobby: true
+  respawn-options:
+    enabled: false
+    time-millisec: 43200000
+    reminders-millisec: []
+    creator:
+      environment: NORMAL
+      generator: ""
+      generate-structures: false
+      type: FLAT
+  gamerules:
+    keepInventory: true
+    doMobSpawning: false
+dirt_world:
+  title: "&b泥土世界"
+  keep-location: false
+  block-protection: false
+  as-lobby: false
+  respawn-options:
+    enabled: true
+    time-millisec: 43200000
+    reminders-millisec: [ 60000, 30000, 15000, 10000, 5000, 4000, 3000, 2000, 1000 ]
+    creator:
+      environment: NORMAL
+      generator: ""
+      generate-structures: false
+      type: FLAT
+  gamerules:
+    keepInventory: true
+    doMobSpawning: false

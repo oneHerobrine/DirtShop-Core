@@ -1,0 +1,12 @@
+prefix: "&7[&bDirtShop&7]&r"
+
+world:
+  world-reseting: "{prefix} &cWorld is reseting. <click:run_command:/dirtshop rejoin>&7[&aRejoin&7]</click>"
+  no-world-to-rejoin: "{prefix} &cNo world to rejoin."
+  rejoin-successfully: "{prefix} &aSucceed to rejoin."
+  invaild-world: "{prefix} &cInvaild world or the world is reloading."
+  world-is-reloading: "{prefix} &cWorld is reloading, please join later."
+
+command:
+  invaild-args: "{prefix} &cInvaild args, please use: &b%example%&a."
+  teleported: "{prefix} &aSuccessfully teleported to &b%world%&a."
